@@ -60,7 +60,7 @@ Random Forest achieved the highest accuracy and F1-score, while the Artificial N
 
 ## Project Authors
 - Fahad Al Malki
-- Faris Al Shuaibi
+- Faris AlShuaibi
 
 ## Academic Information
 - University: Saudi Electronic University
